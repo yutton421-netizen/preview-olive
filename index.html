@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>古民家民宿オリーブ｜喬木村の農家民宿</title>
+<meta name="description" content="古民家民宿オリーブは、長野県喬木村にある明治期の古民家に泊まる農家民宿です。お迎えするのは1日1組だけ。オリーブ栽培を営む農家の宿で、喬木村で唯一の民宿です。ご予約とお問い合わせは、電話かメールで直接どうぞ。">
+<meta property="og:title" content="古民家民宿オリーブ｜喬木村の農家民宿">
+<meta property="og:description" content="明治の家に、1日1組。喬木村の、オリーブの宿。オリーブ農家が営む古民家民宿です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1530642137456-0eb9e57741e4?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<meta name="theme-color" content="#14170f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232b3520'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23ffffff' font-family='serif'%3Eオ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@700&amp;family=Noto+Sans+JP:wght@400;500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "古民家民宿オリーブ",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "長野県",
+    "addressLocality": "下伊那郡喬木村"
+  },
+  "telephone": "080-3313-4631",
+  "email": "minami.shinshu.olive@gmail.com"
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ---------- 設計値 ---------- */
+:root{
+  /* 色：オリーブの深緑（濃淡）＋漆喰の白＋実の黄緑（ボタンのみ） */
+  --color-green:#2b3520;
+  --color-night:#14170f;
+  --color-plaster:#f5f4ec;
+  --color-white:#fff;
+  --color-text:#2b3520;
+  --color-text-sub:#5b6550;
+  --color-on-dark-sub:#d2d8c6;
+  --color-line:#ccd0bf;
+  --color-line-dark:#566349;
+  --color-accent:#d3cc6c;
+  --color-accent-hover:#e2dc8b;
+  --color-on-accent:#1f2716;
+  /* フォント */
+  --font-heading:"Kaisei Decol","Hiragino Mincho ProN","Yu Mincho",serif;
+  --font-body:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --size-xl:44px;
+  --size-l:32px;
+  --size-h2:26px;
+  --size-h3:20px;
+  --size-body:16px;
+  --size-note:12px;
+  /* 余白・角丸 */
+  --gutter:20px;
+  --section:96px;
+  --radius:4px;
+  --bar:56px;
+  --photo-tone:sepia(.12) saturate(.74) contrast(1.05);
+}
+@media (min-width:768px){
+  :root{--size-xl:56px;--size-l:40px;--size-h2:32px;--size-h3:24px;--gutter:40px;--section:120px}
+}
+
+/* ---------- 基本 ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--color-white);color:var(--color-text);font:400 var(--size-body)/1.8 var(--font-body);overflow-wrap:anywhere;line-break:strict}
+h1,h2,h3,p,dl,dd,address{margin:0;padding:0;font-style:normal}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover;background:var(--color-text-sub);filter:var(--photo-tone)}
+h1,h2,h3{font-family:var(--font-heading);font-weight:700;line-height:1.4;letter-spacing:.08em}
+h2{font-size:var(--size-h2)}
+h3{font-size:var(--size-h3)}
+p,dd{text-wrap:pretty;word-break:auto-phrase}
+.phrase{display:inline-block}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.container{width:100%;max-width:1100px;margin-inline:auto;padding-inline:var(--gutter)}
+.section{position:relative;padding-block:var(--section)}
+.section-white{background:var(--color-white)}
+.section-plaster{background:var(--color-plaster)}
+.section-green{background:var(--color-green);color:#fff}
+.section-head{margin-bottom:56px}
+.sub-label{margin-bottom:16px;font-size:var(--size-note);font-weight:500;letter-spacing:.28em;color:var(--color-text-sub)}
+.section-green .sub-label,.stay .sub-label{color:var(--color-on-dark-sub)}
+
+/* ---------- ボタン ---------- */
+.actions{display:grid;gap:8px}
+.button{display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 24px;border:1px solid var(--color-accent);border-radius:var(--radius);background:var(--color-accent);color:var(--color-on-accent);font-weight:500;letter-spacing:.08em;text-decoration:none;transition:background-color .2s}
+.button:hover{background:var(--color-accent-hover)}
+.button-line{border-color:currentColor;background:none;color:inherit}
+.button-line:hover{background:rgba(128,128,112,.24)}
+@media (min-width:768px){.actions{display:inline-grid;grid-template-columns:1fr 1fr;gap:16px}.button{min-width:256px;min-height:64px}}
+
+/* ---------- ヘッダー ---------- */
+.site-header{position:absolute;inset:0 0 auto;z-index:2;color:#fff;padding-top:env(safe-area-inset-top)}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:none}
+.brand{font-family:var(--font-heading);font-weight:700;font-size:18px;letter-spacing:.12em}
+.header-tel{display:inline-flex;align-items:center;min-height:44px;padding-inline:8px;margin-right:-8px;font-size:15px;font-weight:500;letter-spacing:.08em;text-underline-offset:8px;text-decoration-thickness:1px}
+@media (min-width:1024px){.site-header .container{height:88px;padding-inline:64px}.brand{font-size:22px}}
+
+/* ---------- ファーストビュー：雑誌の表紙のように、屋号を大きく ---------- */
+.hero{position:relative;display:flex;align-items:flex-end;min-height:100vh;min-height:100svh;overflow:hidden;background:var(--color-night);color:#fff}
+.hero-photo{position:absolute;inset:0 0 24%;overflow:hidden;isolation:isolate}
+.hero-photo img{object-position:52% 50%;background:var(--color-night);filter:var(--photo-tone) brightness(1.35);animation:slow-zoom 20s ease-out both}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,23,15,.5) 0,rgba(20,23,15,0) 24%,rgba(20,23,15,.2) 52%,var(--color-night) 100%)}
+@keyframes slow-zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero-body{position:relative;padding-top:80px;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+.hero-name{line-height:1;letter-spacing:.06em;text-shadow:0 0 40px rgba(20,23,15,.5)}
+.hero-name span{display:block}
+.hero-kind{font-size:40px}
+.hero-title{margin:8px 0 0 -.06em;font-size:min(22.4vw,176px);letter-spacing:-.02em;white-space:nowrap}
+.hero-copy{margin-top:24px;font-family:var(--font-heading);font-weight:700;font-size:clamp(20px,6.1vw,26px);line-height:1.5;letter-spacing:.04em}
+.hero-sub{margin-top:8px}
+.hero .actions{margin-top:24px}
+@media (max-width:767px) and (max-height:620px){.hero-copy{margin-top:16px}.hero .actions{margin-top:16px}.hero-body{padding-bottom:16px}}
+@media (min-width:768px){
+  .hero-body{max-width:none;padding-bottom:64px}
+  .hero-kind{font-size:56px}
+  .hero-copy{margin-top:40px;font-size:32px}
+}
+@media (min-width:1024px){
+  .hero-photo{inset:0}
+  .hero-photo::after{background:linear-gradient(0deg,rgba(20,23,15,.84) 0,rgba(20,23,15,.24) 56%,rgba(20,23,15,.4) 100%)}
+  .hero-body{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;padding-inline:64px}
+  .hero-kind{font-size:clamp(48px,4.6vw,64px)}
+  .hero-title{font-size:min((100vw - 504px) / 4,34svh)}
+  .hero-copy{margin-top:0;font-size:25px}
+  .hero-text{flex:none;width:336px;padding-bottom:16px}
+  .hero .actions{display:grid;grid-template-columns:1fr;gap:8px}
+  .hero .button{min-height:56px}
+}
+
+/* ---------- 選ばれる理由：写真に、漆喰色の紙を重ねる ---------- */
+.reasons{overflow:hidden}
+.reason-item+.reason-item{margin-top:64px}
+.reason-photo{overflow:hidden;aspect-ratio:3/2;margin-inline:calc(var(--gutter) * -1)}
+.reason-text{position:relative;margin:-40px 24px 0 calc(var(--gutter) * -1);padding:32px 24px 0 var(--gutter);background:var(--color-plaster)}
+.reason-number{display:flex;align-items:center;gap:16px;margin-bottom:16px;font-family:var(--font-heading);font-size:20px;line-height:1;color:var(--color-text-sub)}
+.reason-number::after{content:"";flex:1;height:1px;background:var(--color-line)}
+.reason-text h3{margin-bottom:16px;font-size:clamp(20px,6.4vw,24px)}
+.reason-item:nth-child(even) .reason-text{margin:-40px calc(var(--gutter) * -1) 0 24px;padding:32px var(--gutter) 0 24px}
+@media (min-width:768px){
+  .reason-item{display:grid;grid-template-columns:repeat(12,1fr);align-items:end}
+  .reason-item+.reason-item{margin-top:120px}
+  .reason-photo{grid-area:1/1/2/10;margin-inline:0}
+  .reason-text,.reason-item:nth-child(even) .reason-text{z-index:1;grid-area:1/7/2/13;margin:0 0 -40px;padding:40px 0 0 40px}
+  .reason-item:nth-child(even) .reason-photo{grid-area:1/4/2/13}
+  .reason-item:nth-child(even) .reason-text{grid-area:1/1/2/7;padding:40px 40px 0 0}
+  .reason-number{font-size:var(--size-l)}
+}
+@media (min-width:1024px){
+  .reason-photo{margin-left:calc((100vw - min(100vw,1100px)) / -2 - 40px)}
+  .reason-item:nth-child(even) .reason-photo{margin-right:calc((100vw - min(100vw,1100px)) / -2 - 40px)}
+  .reason-text{padding:64px 0 0 64px}
+  .reason-item:nth-child(even) .reason-text{padding:64px 64px 0 0}
+  .reason-text h3{font-size:var(--size-h2)}
+}
+
+/* ---------- 宿の紹介：オリーブを描いた襖が開き、庭が見える ---------- */
+.stay{padding-top:0;background:var(--color-night);color:#fff;overflow:hidden}
+.fusuma{position:relative;height:min(132vw,84svh);overflow:hidden;isolation:isolate}
+.fusuma-photo{position:absolute;inset:0}
+.fusuma-photo img{object-position:44% 50%;background:var(--color-night);filter:var(--photo-tone) brightness(1.15)}
+.fusuma::after{content:"";position:absolute;inset:auto 0 0;height:24%;background:linear-gradient(0deg,var(--color-night),rgba(20,23,15,0))}
+.fusuma-panel{position:absolute;z-index:1;top:0;bottom:0;width:50%;overflow:hidden;background:var(--color-plaster);border:solid var(--color-night);border-width:8px 4px;transform:translateX(-88%);transition:transform 1.8s cubic-bezier(.6,0,.2,1) .3s}
+.fusuma-panel.is-right{right:0;transform:translateX(88%)}
+.js .fusuma:not(.is-open) .fusuma-panel{transform:none}
+.fusuma-panel svg{position:absolute;inset:0;width:100%;height:100%}
+.branch{fill:none;stroke:var(--color-text-sub);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.branch ellipse{fill:var(--color-on-dark-sub)}
+.branch-leaf{fill:var(--color-line);fill-opacity:.55}
+.fusuma-pull{position:absolute;top:56%;right:16px;width:32px;height:32px;border:2px solid var(--color-text-sub);border-radius:50%;background:var(--color-plaster)}
+.is-right .fusuma-pull{right:auto;left:16px}
+.stay .container{padding-top:40px}
+.stay .section-head{margin-bottom:24px}
+.stay h2{font-size:clamp(28px,8.4vw,36px)}
+.stay-text p+p{margin-top:16px}
+@media (min-width:768px){
+  .fusuma{height:min(72vw,96svh)}
+  .fusuma-pull{width:48px;height:48px;right:24px}
+  .is-right .fusuma-pull{left:24px}
+  .stay .container{display:grid;grid-template-columns:7fr 5fr;gap:40px;align-items:end;padding-top:64px}
+  .stay .section-head{margin:0}
+  .stay h2{font-size:var(--size-l)}
+}
+@media (min-width:1024px){.fusuma{height:96svh}.stay h2{font-size:var(--size-xl)}}
+
+/* ---------- ふるさと納税：宿泊券に見立てた案内 ---------- */
+.gift{overflow:hidden}
+.gift-photo{overflow:hidden;aspect-ratio:4/3;margin:0 calc(var(--gutter) * -1) 40px 40px}
+.gift-photo img{object-position:50% 78%}
+.gift .section-head{margin-bottom:24px}
+.ticket{display:grid;grid-template-columns:72px 1fr;margin-top:40px;border:1px solid var(--color-text-sub);border-radius:var(--radius);background:var(--color-plaster)}
+.ticket-title{display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;border-right:1px dashed var(--color-text-sub);font-family:var(--font-heading);font-weight:700;font-size:24px;letter-spacing:.32em;padding-block:24px}
+.ticket dl{padding:16px 24px}
+.ticket dl div{padding-block:16px}
+.ticket dl div+div{border-top:1px solid var(--color-line)}
+.ticket dt{font-size:14px;color:var(--color-text-sub)}
+.ticket dd{font-family:var(--font-heading);font-weight:700;font-size:20px;line-height:1.5}
+@media (min-width:768px){
+  .gift .container{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center}
+  .gift-photo{aspect-ratio:3/4;margin:0}
+  .ticket{grid-template-columns:96px 1fr}
+}
+@media (min-width:1024px){.gift-photo{margin-left:calc((100vw - min(100vw,1100px)) / -2 - 40px)}.gift .container{gap:96px}}
+
+/* ---------- 予約の案内 ---------- */
+.contact-list{margin-top:40px;border-bottom:1px solid var(--color-line-dark)}
+.contact-list div{padding-block:24px;border-top:1px solid var(--color-line-dark)}
+.contact-list dt{color:var(--color-on-dark-sub)}
+.contact-list dd{font-family:var(--font-heading);font-weight:700;line-height:1.4}
+.contact-list a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none}
+.contact-list a:hover{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:1px}
+.contact-tel{font-size:clamp(32px,10.4vw,40px);letter-spacing:.02em;white-space:nowrap}
+.contact-mail{font-size:clamp(16px,5vw,20px)}
+.reserve .section-head{margin-bottom:24px}
+.reserve .actions{margin-top:40px}
+@media (min-width:768px){
+  .contact-list{margin-top:64px}
+  .contact-list div{display:grid;grid-template-columns:1fr 4fr;align-items:center;gap:40px;padding-block:32px}
+  .contact-tel{font-size:56px}
+  .contact-mail{font-size:28px}
+}
+@media (min-width:1024px){.contact-tel{font-size:88px}.contact-mail{font-size:36px}}
+
+/* ---------- アクセス ---------- */
+.access-grid{display:grid;gap:40px}
+.info-list{border-bottom:1px solid var(--color-line)}
+.info-list div{padding-block:16px;border-top:1px solid var(--color-line)}
+.info-list dt{color:var(--color-text-sub)}
+.info-list a{display:inline-flex;align-items:center;min-height:44px;margin-block:-8px;text-underline-offset:4px;text-decoration-thickness:1px}
+.access-map{display:block;width:calc(100% + var(--gutter) * 2);margin-inline:calc(var(--gutter) * -1);height:400px;border:0;background:var(--color-line)}
+.map-link{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;text-underline-offset:4px}
+@media (min-width:768px){.access-map{width:100%;margin-inline:0;height:480px}}
+@media (min-width:1024px){.access-grid{grid-template-columns:4fr 8fr;gap:64px}}
+
+/* ---------- よくある質問 ---------- */
+.faq-list{border-top:1px solid var(--color-line)}
+.faq-item{border-bottom:1px solid var(--color-line)}
+.faq-button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:80px;padding:16px 0;border:0;background:none;color:inherit;font:700 18px/1.6 var(--font-heading);letter-spacing:0;text-align:left;cursor:pointer}
+.faq-mark{position:relative;flex:none;width:24px;height:24px}
+.faq-mark::before,.faq-mark::after{content:"";position:absolute;left:4px;top:11px;width:16px;height:1px;background:currentColor;transition:transform .3s}
+.faq-mark::after{transform:rotate(90deg)}
+.faq-button[aria-expanded="true"] .faq-mark::after{transform:none}
+.faq-answer{padding:0 40px 24px 0;color:var(--color-text-sub)}
+@media (min-width:768px){.faq-button{font-size:20px}}
+@media (min-width:1024px){.faq-grid{display:grid;grid-template-columns:5fr 7fr;gap:40px}}
+
+/* ---------- 最終CTA ---------- */
+.final{isolation:isolate;display:flex;align-items:center;min-height:640px;background:var(--color-green);color:#fff;overflow:hidden}
+.final-photo{position:absolute;inset:0;z-index:-1}
+.final-photo img{object-position:50% 60%}
+.final-photo::after{content:"";position:absolute;inset:0;background:rgba(20,23,15,.5)}
+.final .sub-label{color:#fff}
+.final-copy{margin-bottom:24px;font-size:clamp(21px,6.9vw,40px);letter-spacing:.04em}
+.final-lead{margin-bottom:40px}
+.final .actions{gap:16px}
+.final .button{min-height:72px;font-size:18px}
+@media (min-width:768px){.final{min-height:720px;text-align:center}.final-copy{font-size:var(--size-xl)}.final .button{min-width:320px}}
+
+/* ---------- フッター ---------- */
+.site-footer{padding-block:64px 40px;background:var(--color-green);color:#fff}
+.footer-name{margin-bottom:16px;font-family:var(--font-heading);font-weight:700;font-size:26px;letter-spacing:.12em}
+.site-footer address a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;text-decoration-thickness:1px}
+.footer-note{margin-top:24px;font-size:14px;color:var(--color-on-dark-sub)}
+.footer-credit{margin-top:40px;padding-top:16px;border-top:1px solid var(--color-line-dark);font-size:var(--size-note);color:var(--color-on-dark-sub)}
+
+/* ---------- スマホ固定バー ---------- */
+.tel-bar{position:fixed;inset:auto 0 0;z-index:10;display:flex;align-items:center;justify-content:center;height:calc(var(--bar) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--color-accent);color:var(--color-on-accent);font-weight:500;letter-spacing:.12em;text-decoration:none;visibility:hidden;transform:translateY(100%);transition:transform .3s,visibility .3s}
+.tel-bar.is-visible{visibility:visible;transform:none}
+.tel-bar:focus-visible{outline-offset:-6px}
+@media (max-width:767px){body{padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom));background:var(--color-green)}}
+@media (min-width:768px){.tel-bar{display:none}}
+
+/* ---------- フェードイン ---------- */
+.js .fade{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--delay,0s)}
+.js .fade.is-shown{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .js .fade{opacity:1;transform:none;transition:none}
+  .hero-photo img{animation:none}
+  .js .fusuma-panel{transition:none}
+  .tel-bar,.button,.faq-mark::after{transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 襖絵の図案（オリーブの枝） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="branch-all" viewBox="0 0 1000 620"><g class="branch"><path d="M-20 560C220 520 420 330 760 250M330 405C430 470 560 520 700 500M180 490C230 380 270 250 370 150M1020 60C900 90 800 160 740 300"/><path class="branch-leaf" d="M35 548Q62 591 112 586Q85 544 35 548M35 548Q74 520 68 472Q28 500 35 548M89 532Q118 573 169 566Q139 525 89 532M89 532Q135 514 141 465Q95 483 89 532M142 512Q175 557 230 549Q197 504 142 512M142 512Q183 495 188 451Q147 467 142 512M195 488Q240 522 291 499Q247 465 195 488M195 488Q225 463 217 426Q187 451 195 488M249 462Q280 513 340 510Q309 459 249 462M249 462Q289 428 277 378Q238 412 249 462M304 434Q335 457 369 441Q339 418 304 434M304 434Q335 410 328 372Q298 396 304 434M361 406Q395 432 434 414Q400 388 361 406M361 406Q404 385 407 337Q363 357 361 406M420 376Q460 417 514 400Q474 360 420 376M420 376Q461 345 453 293Q411 325 420 376M481 348Q516 387 567 374Q532 335 481 348M481 348Q517 323 512 279Q476 304 481 348M545 320Q573 374 633 374Q605 321 545 320M545 320Q585 284 572 232Q532 268 545 320M612 294Q641 325 682 315Q654 283 612 294M612 294Q648 277 650 238Q614 255 612 294M684 270Q706 312 752 312Q731 271 684 270M684 270Q721 243 714 197Q677 224 684 270M760 250Q815 267 855 227Q801 210 760 250M375 432Q376 474 413 493Q412 451 375 432M375 432Q422 439 451 399Q403 393 375 432M423 456Q407 500 439 534Q454 490 423 456M423 456Q470 478 511 446Q464 425 423 456M474 476Q467 519 501 545Q508 502 474 476M474 476Q516 491 549 461Q507 446 474 476M527 491Q519 546 564 578Q571 524 527 491M527 491Q569 501 597 469Q555 459 527 491M583 501Q597 538 635 543Q621 506 583 501M583 501Q624 493 636 454Q595 462 583 501M641 504Q654 550 700 560Q687 514 641 504M641 504Q695 502 718 453Q664 455 641 504M700 500Q748 521 789 488Q741 467 700 500M198 448Q245 444 264 401Q217 405 198 448M198 448Q213 407 184 374Q169 415 198 448M217 405Q270 421 310 382Q257 365 217 405M217 405Q234 349 193 308Q176 363 217 405M236 360Q282 360 303 318Q257 319 236 360M236 360Q239 308 195 280Q191 333 236 360M256 316Q317 314 343 260Q283 262 256 316M256 316Q273 276 246 243Q229 283 256 316M279 273Q322 287 354 256Q312 242 279 273M279 273Q295 237 271 206Q255 242 279 273M305 230Q356 234 384 192Q333 187 305 230M305 230Q330 185 303 142Q277 187 305 230M335 189Q381 203 415 170Q369 155 335 189M335 189Q349 142 314 108Q300 155 335 189M370 150Q426 136 439 80Q383 94 370 150M970 75Q941 47 902 59Q931 88 970 75M970 75Q927 112 940 167Q982 130 970 75M923 96Q890 70 852 86Q884 112 923 96M923 96Q880 137 895 194Q938 153 923 96M878 123Q827 93 776 124Q828 154 878 123M878 123Q849 165 872 211Q902 169 878 123M838 156Q802 138 770 160Q805 179 838 156M838 156Q793 196 807 254Q851 214 838 156M801 196Q749 183 712 222Q764 236 801 196M801 196Q769 243 794 293Q827 247 801 196M768 244Q726 232 695 264Q737 276 768 244M768 244Q742 292 772 337Q798 290 768 244M740 300Q705 325 711 367Q745 342 740 300"/><ellipse cx="97" cy="558" rx="11" ry="15"/><ellipse cx="312" cy="460" rx="11" ry="15"/><ellipse cx="553" cy="346" rx="11" ry="15"/><ellipse cx="431" cy="482" rx="11" ry="15"/><ellipse cx="649" cy="530" rx="11" ry="15"/><ellipse cx="225" cy="431" rx="11" ry="15"/><ellipse cx="313" cy="256" rx="11" ry="15"/><ellipse cx="931" cy="122" rx="11" ry="15"/><ellipse cx="776" cy="270" rx="11" ry="15"/></g></symbol></svg>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container">
+    <p class="brand">古民家民宿オリーブ</p>
+    <a class="header-tel" href="tel:08033134631">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero" aria-label="古民家民宿オリーブの紹介">
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1530642137456-0eb9e57741e4?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1530642137456-0eb9e57741e4?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1530642137456-0eb9e57741e4?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(max-aspect-ratio:3/2) 150vh, 100vw" width="1600" height="1067" loading="eager" fetchpriority="high"
+        alt="濃い茶色を背に、青い実をつけたオリーブの枝"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1543872980-ac54e8f41d5a?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container hero-body">
+      <h1 class="hero-name"><span class="hero-kind">古民家民宿</span><span class="hero-title">オリーブ</span></h1>
+      <div class="hero-text">
+        <p class="hero-copy"><span class="phrase">明治の家に、1日1組。</span><br><span class="phrase">喬木村の、オリーブの宿。</span></p>
+        <p class="hero-sub"><span class="phrase">長野県下伊那郡、喬木村。</span><span class="phrase">オリーブ農家が営む農家民宿です。</span></p>
+        <div class="actions">
+          <a class="button" href="tel:08033134631">電話で予約する</a>
+          <a class="button button-line" href="mailto:minami.shinshu.olive@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-plaster reasons" aria-labelledby="reason-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sub-label" lang="en">REASON</p>
+        <h2 id="reason-title"><span class="phrase">この村で、</span><span class="phrase">ここにしかない夜。</span></h2>
+      </div>
+      <article class="reason-item">
+        <div class="reason-photo fade"><img src="https://images.unsplash.com/photo-1469389129974-57d1740a01a0?q=80&amp;w=1400&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1469389129974-57d1740a01a0?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1469389129974-57d1740a01a0?q=80&amp;w=1400&amp;auto=format&amp;fit=crop 1400w"
+        sizes="(min-width:768px) 75vw, 100vw" width="1400" height="933" loading="lazy"
+        alt="木漏れ日を受ける、古い柱と梁の木組み"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1548293705-42e8d566829d?q=80&amp;w=1400&amp;auto=format&amp;fit=crop'"></div>
+        <div class="reason-text fade" style="--delay:.1s">
+          <p class="reason-number">01</p>
+          <h3><span class="phrase">明治期の古民家を、</span><span class="phrase">1組だけで</span></h3>
+          <p>明治期に建てられた古民家に泊まる宿です。お迎えするのは、<span class="phrase">1日1組</span>だけ。ほかの宿泊客と重なることはありません。</p>
+        </div>
+      </article>
+      <article class="reason-item">
+        <div class="reason-photo fade"><img src="https://images.unsplash.com/photo-1486787284432-3749cdce2660?q=80&amp;w=1400&amp;h=933&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.5&amp;fp-z=1"
+        srcset="https://images.unsplash.com/photo-1486787284432-3749cdce2660?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.5&amp;fp-z=1 800w, https://images.unsplash.com/photo-1486787284432-3749cdce2660?q=80&amp;w=1400&amp;h=933&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.5&amp;fp-z=1 1400w"
+        sizes="(min-width:768px) 75vw, 100vw" width="1400" height="933" loading="lazy"
+        alt="雲間から光の差す、緑の山あい"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1444065707204-12decac917e8?q=80&amp;w=1400&amp;auto=format&amp;fit=crop'"></div>
+        <div class="reason-text fade" style="--delay:.1s">
+          <p class="reason-number">02</p>
+          <h3><span class="phrase">喬木村に、</span><span class="phrase">民宿はここだけ</span></h3>
+          <p>長野県の南、下伊那郡の喬木村。この村で唯一の民宿です。村に泊まる旅は、ここから始まります。</p>
+        </div>
+      </article>
+      <article class="reason-item">
+        <div class="reason-photo fade"><img src="https://images.unsplash.com/photo-1574287046115-e553830d20a5?q=80&amp;w=1400&amp;h=933&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.56&amp;fp-z=1.35"
+        srcset="https://images.unsplash.com/photo-1574287046115-e553830d20a5?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.56&amp;fp-z=1.35 800w, https://images.unsplash.com/photo-1574287046115-e553830d20a5?q=80&amp;w=1400&amp;h=933&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.56&amp;fp-z=1.35 1400w"
+        sizes="(min-width:768px) 75vw, 100vw" width="1400" height="933" loading="lazy"
+        alt="白い壁に影を落とす、鉢植えのオリーブ"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1543872980-ac54e8f41d5a?q=80&amp;w=1400&amp;auto=format&amp;fit=crop'"></div>
+        <div class="reason-text fade" style="--delay:.1s">
+          <p class="reason-number">03</p>
+          <h3><span class="phrase">宿の主は、</span><span class="phrase">オリーブ農家</span></h3>
+          <p>営むのは、南信州でオリーブを育てる農家です。オリーブの花言葉は「平和」と「叡智」。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section stay" aria-labelledby="stay-title">
+    <div class="fusuma" id="fusuma">
+      <div class="fusuma-photo"><img src="https://images.unsplash.com/photo-1548293705-42e8d566829d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1548293705-42e8d566829d?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1548293705-42e8d566829d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(max-aspect-ratio:3/2) 126vh, 100vw" width="1600" height="1067" loading="lazy"
+        alt="ほの暗い戸口の先に見える、飛び石と緑の庭"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1469389129974-57d1740a01a0?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'"></div>
+      <div class="fusuma-panel" aria-hidden="true"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 500 620"><use href="#branch-all" width="1000" height="620"/></svg><span class="fusuma-pull"></span></div>
+      <div class="fusuma-panel is-right" aria-hidden="true"><svg preserveAspectRatio="xMidYMid slice" viewBox="500 0 500 620"><use href="#branch-all" width="1000" height="620"/></svg><span class="fusuma-pull"></span></div>
+    </div>
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sub-label" lang="en">STAY</p>
+        <h2 id="stay-title"><span class="phrase">襖を開けると、</span><span class="phrase">オリーブの庭。</span></h2>
+      </div>
+      <div class="stay-text fade">
+        <p>部屋を仕切るのは、襖と障子。<br>庭には、農家が育てたオリーブが枝を広げます。</p>
+        <p>明治から残る家を、1組だけで使う夜です。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ふるさと納税の案内 -->
+  <section class="section section-white gift" aria-labelledby="gift-title">
+    <div class="container">
+      <div class="gift-photo fade"><img src="https://images.unsplash.com/photo-1543872980-ac54e8f41d5a?q=80&amp;w=1200&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.68&amp;fp-z=1.2"
+        srcset="https://images.unsplash.com/photo-1543872980-ac54e8f41d5a?q=80&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.68&amp;fp-z=1.2 800w, https://images.unsplash.com/photo-1543872980-ac54e8f41d5a?q=80&amp;w=1200&amp;h=1600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.55&amp;fp-y=0.68&amp;fp-z=1.2 1200w"
+        sizes="(min-width:768px) 48vw, 90vw" width="1200" height="1600" loading="lazy"
+        alt="明るい壁の前で葉を広げる、オリーブの若木"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1574287046115-e553830d20a5?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'"></div>
+      <div>
+        <div class="section-head fade">
+        <p class="sub-label" lang="en">FURUSATO TAX</p>
+        <h2 id="gift-title"><span class="phrase">村への寄付が、</span><span class="phrase">古民家の一晩になる。</span></h2>
+      </div>
+        <p class="fade">ふるさと納税の返礼品に、宿泊券を出品しています。喬木村を応援しながら、この宿に泊まれます。</p>
+        <div class="ticket fade">
+          <p class="ticket-title">宿泊券</p>
+          <dl>
+            <div><dt>掲載先</dt><dd><span class="phrase">JRE MALLの</span><span class="phrase">ふるさと納税</span></dd></div>
+            <div><dt>掲載先</dt><dd><span class="phrase">JALの</span><span class="phrase">ふるさと納税</span></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 予約の案内 -->
+  <section class="section section-green reserve" aria-labelledby="reserve-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sub-label" lang="en">RESERVATION</p>
+        <h2 id="reserve-title"><span class="phrase">1日1組だから、</span><span class="phrase">まずは、空き日から。</span></h2>
+      </div>
+      <p class="fade">ご予約もお問い合わせも、宿が直接承ります。<span class="phrase">泊まりたい日を、お知らせください。</span></p>
+      <dl class="contact-list fade">
+        <div><dt>電話</dt><dd class="contact-tel"><a href="tel:08033134631">080-3313-4631</a></dd></div>
+        <div><dt>メール</dt><dd class="contact-mail"><a href="mailto:minami.shinshu.olive@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">minami.shinshu.olive@gmail.com</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-plaster" aria-labelledby="access-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sub-label" lang="en">ACCESS</p>
+        <h2 id="access-title"><span class="phrase">南信州の、</span><span class="phrase">喬木村へ。</span></h2>
+      </div>
+      <div class="access-grid fade">
+        <div>
+          <dl class="info-list">
+            <div><dt>所在地</dt><dd>長野県下伊那郡喬木村</dd></div>
+            <div><dt>電話</dt><dd><a href="tel:08033134631">080-3313-4631</a></dd></div>
+            <div><dt>メール</dt><dd><a href="mailto:minami.shinshu.olive@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">minami.shinshu.olive@gmail.com</a></dd></div>
+          </dl>
+          <a class="map-link" href="https://maps.google.com/maps?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E4%B8%8B%E4%BC%8A%E9%82%A3%E9%83%A1%E5%96%AC%E6%9C%A8%E6%9D%91+%E5%8F%A4%E6%B0%91%E5%AE%B6%E6%B0%91%E5%AE%BF%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96" target="_blank" rel="noopener">Googleマップで場所を見る</a>
+        </div>
+        <iframe class="access-map" src="https://maps.google.com/maps?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E4%B8%8B%E4%BC%8A%E9%82%A3%E9%83%A1%E5%96%AC%E6%9C%A8%E6%9D%91+%E5%8F%A4%E6%B0%91%E5%AE%B6%E6%B0%91%E5%AE%BF%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96&amp;output=embed" title="古民家民宿オリーブ（長野県下伊那郡喬木村）の地図" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-white" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div class="section-head fade">
+        <p class="sub-label" lang="en">QUESTION</p>
+        <h2 id="faq-title"><span class="phrase">泊まる前に、</span><span class="phrase">聞いておきたいこと。</span></h2>
+      </div>
+      <div class="faq-list fade">
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-1">どうやって予約しますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>電話かメールでご予約ください。<span class="phrase">1日1組</span>の宿なので、泊まりたい日を先にお知らせください。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-2">ふるさと納税でも泊まれますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>はい、泊まれます。JRE MALLとJALのふるさと納税に、返礼品として宿泊券を出品しています。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-3">ほかの宿泊客と一緒になりますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>いいえ、なりません。お迎えするのは<span class="phrase">1日1組</span>だけです。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-4">どんな建物ですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-4"><p>明治期に建てられた古民家です。オリーブ栽培を営む農家が、宿として開いています。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="section final" aria-labelledby="final-title">
+    <div class="final-photo"><img src="https://images.unsplash.com/photo-1444065707204-12decac917e8?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1444065707204-12decac917e8?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1444065707204-12decac917e8?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(max-aspect-ratio:3/2) 120vh, 100vw" width="1600" height="1067" loading="lazy"
+        alt="幾重にも重なる、夕暮れの山の稜線"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1486787284432-3749cdce2660?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'"></div>
+    <div class="container fade">
+      <p class="sub-label" lang="en">CONTACT</p>
+      <h2 class="final-copy" id="final-title"><span class="phrase">明治の家に、1日1組。</span><br><span class="phrase">喬木村の、オリーブの宿。</span></h2>
+      <p class="final-lead">泊まりたい日が決まったら、宿へ直接どうぞ。</p>
+      <div class="actions">
+          <a class="button" href="tel:08033134631">電話で予約する</a>
+          <a class="button button-line" href="mailto:minami.shinshu.olive@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">古民家民宿オリーブ</p>
+    <address>
+      長野県下伊那郡喬木村<br>
+      <a href="tel:08033134631">080-3313-4631</a><br>
+      <a href="mailto:minami.shinshu.olive@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">minami.shinshu.olive@gmail.com</a>
+    </address>
+    <p class="footer-note"><span class="phrase">このサイトは古民家民宿オリーブの紹介ページです。</span><span class="phrase">写真はイメージです。</span></p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ固定バー -->
+<a class="tel-bar" id="tel-bar" href="tel:08033134631">電話する</a>
+
+<script>
+(function(){
+  // よくある質問：JavaScriptが動くときだけ閉じておく
+  document.querySelectorAll('.faq-button').forEach(function(button){
+    var answer=document.getElementById(button.getAttribute('aria-controls'));
+    function set(open){button.setAttribute('aria-expanded',open);answer.hidden=!open}
+    set(false);
+    button.addEventListener('click',function(){set(answer.hidden)});
+  });
+  var fades=document.querySelectorAll('.fade'),bar=document.getElementById('tel-bar'),fusuma=document.getElementById('fusuma');
+  if(!('IntersectionObserver' in window)){
+    fades.forEach(function(el){el.classList.add('is-shown')});
+    bar.classList.add('is-visible');
+    fusuma.classList.add('is-open');
+    return;
+  }
+  // スクロールに合わせたフェードイン
+  var fadeObserver=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){entry.target.classList.add('is-shown');fadeObserver.unobserve(entry.target)}
+    });
+  },{rootMargin:'0px 0px -8% 0px'});
+  fades.forEach(function(el){fadeObserver.observe(el)});
+  // 宿の紹介：襖を一度だけ開ける
+  var fusumaObserver=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){fusuma.classList.add('is-open');fusumaObserver.disconnect()}
+    });
+  },{threshold:.45});
+  fusumaObserver.observe(fusuma);
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function(entries){
+    bar.classList.toggle('is-visible',!entries[entries.length-1].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
